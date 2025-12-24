@@ -1,7 +1,7 @@
 $now = Get-Date
 
 $timeMorning = Get-Date -Hour 8 -Minute 10 -Second 0
-$timeEvening = Get-Date -Hour 20 -Minute 10 -Second 0
+$timeEvening = Get-Date -Hour 20 -Minute 02 -Second 0
 
 if ($now -lt $timeMorning) {
     $targetTime = $timeMorning
